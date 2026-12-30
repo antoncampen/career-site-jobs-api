@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.antoncampen/career-site-jobs-api",
+  "title": "Career Site Jobs API",
+  "description": "Live jobs from Workday, Greenhouse, Lever, Ashby & more career sites; monitor mode for new jobs only",
+  "repository": {
+    "url": "https://github.com/antoncampen/career-site-jobs-api",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/antoncampen/career-site-jobs-api",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=antoncampen/career-site-jobs-api",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer token: \"Bearer <your Apify API token>\" (Apify Console > Settings > API & Integrations). Clients that support OAuth can omit it.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
